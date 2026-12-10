@@ -275,6 +275,6 @@ MIT, see [LICENSE](LICENSE). Bundled font: DejaVu Sans (free licence).
 <a href="https://www.instagram.com/yashwanthan.mj?knvt=MWNwczQ1aTVobGVveg=="><img src="https://img.shields.io/badge/-Instagram-E4405F?logo=instagram&logoColor=white" height="20" alt="Instagram"></a>
 <a href="https://youtube.com/@fixmejo?si=UAZIv7ANeBsgr5WB"><img src="https://img.shields.io/badge/-YouTube-FF0000?logo=youtube&logoColor=white" height="20" alt="YouTube"></a>
 
-<img width="2969" height="857" alt="1000330614" src="https://github.com/user-attachments/assets/55f581e1-090e-4202-ae2b-ea74abb626f5" />
+<img width="2225" height="1080" alt="1000331884" src="https://github.com/user-attachments/assets/4ca70086-e9e8-43bb-af39-47fbf0e4d343" />
 
 </div>
