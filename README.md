@@ -6,7 +6,8 @@
 
 <br><br>
 
-<img width="3464" height="1319" alt="1000330342" src="https://github.com/user-attachments/assets/5917cb88-7ac6-41bd-8c4a-c0a3ce08c4aa" />
+
+<img width="150" height="150" alt="1000330343" src="https://github.com/user-attachments/assets/2d76fe9a-a9b7-4330-a42c-4fda9a57210e" />
 
 
 # Yasho Invoice
